@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Destinos de turismo de anime en Tokio y Kanagawa.">
+  <title>Destinos Anime | Anime Japan Travel</title>
+  <link rel="icon" href="images/favicon.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido" data-i18n="skip">Saltar al contenido principal</a>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">AJ</span><span class="brand-text">ANIME JAPAN <span class="brand-accent">TRAVEL</span><small>BILINGUAL TOURISM PLATFORM · 観光</small></span></a>
+    <nav class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+          <li class="has-submenu">
+            <a href="destinos.html" aria-current="page" data-i18n="nav.destinations">Destinos</a>
+            <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-destinos" aria-label="Submenú de Destinos" data-i18n-label="nav.toggleDestinations"><span aria-hidden="true">▾</span></button>
+            <ul class="submenu" id="submenu-destinos">
+              <li><a href="destinos.html#akihabara">Akihabara</a></li>
+              <li><a href="destinos.html#kanda">Kanda Myojin</a></li>
+              <li><a href="destinos.html#odaiba">Odaiba</a></li>
+              <li><a href="destinos.html#kamakura">Kamakura</a></li>
+              <li><a href="destinos.html#enoshima">Enoshima</a></li>
+            </ul>
+          </li>
+          <li class="has-submenu">
+            <a href="planifica.html" data-i18n="nav.plan">Planifica tu viaje</a>
+            <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-planifica" aria-label="Submenú de Planifica tu viaje" data-i18n-label="nav.togglePlan"><span aria-hidden="true">▾</span></button>
+            <ul class="submenu" id="submenu-planifica">
+              <li><a href="planifica.html#dia1" data-i18n="nav.day1">Día 1 · Inmersión en Tokio</a></li>
+              <li><a href="planifica.html#dia2" data-i18n="nav.day2">Día 2 · Contrastes urbanos</a></li>
+              <li><a href="planifica.html#dia3" data-i18n="nav.day3">Día 3 · Costa de Kanagawa</a></li>
+              <li><a href="planifica.html#mapa" data-i18n="nav.map">Mapa del itinerario</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    <nav class="lang-nav" aria-label="Idioma"><ul><li><a href="destinos.html" aria-current="true" data-lang="es">ES</a></li><li><a href="#intro-en" data-lang="en"><span lang="en">EN</span><span class="sr-only"> (resumen en inglés)</span></a></li></ul></nav>
+  </div></header>
+
+  <!-- Mensaje de bienvenida: lo completa js/main.js según la hora y el idioma -->
+  <aside class="welcome-bar" id="welcome" aria-label="Mensaje de bienvenida" hidden>
+    <div class="container welcome-inner">
+      <p class="welcome-text" aria-live="polite">
+        <span class="welcome-jp" lang="ja"></span><span class="welcome-romaji" lang="ja-Latn"></span>
+        <strong class="welcome-greeting"></strong>
+        <span class="welcome-detail"></span>
+      </p>
+      <a class="welcome-link" href="destinos.html"></a>
+      <button type="button" class="welcome-close" aria-label="Cerrar mensaje de bienvenida"><span aria-hidden="true">×</span></button>
+    </div>
+  </aside>
+
+  <main id="contenido" tabindex="-1">
+    <section class="section" aria-labelledby="destinos-title">
+      <div class="container">
+        <p class="eyebrow">Exploración / Seichijunrei</p>
+        <h1 class="section-title" id="destinos-title">Destinos Anime</h1>
+        <p class="lead">Explora lugares reales donde la rica cultura japonesa, las narrativas emblemáticas de la animación y el turismo de peregrinación se encuentran.</p>
+        <p class="lead" id="intro-en" lang="en">Explore real locations where Japanese culture, animation narratives and pilgrimage tourism meet.</p>
+        <fieldset class="filter-panel" disabled aria-describedby="filter-note"><legend class="sr-only">Filtros de destinos (vista previa)</legend>
+          <div class="field"><label for="region">Región</label><select id="region" name="region"><option>Todas las regiones</option><option>Kanto</option></select></div>
+          <div class="field"><label for="ciudad">Ciudad</label><select id="ciudad" name="ciudad"><option>Todas las ciudades</option><option>Tokio</option><option>Kamakura</option><option>Enoshima</option></select></div>
+          <div class="field"><label for="tipo">Tipo de destino</label><select id="tipo" name="tipo"><option>Todos los tipos</option><option>Cultura Otaku</option><option>Tradición</option><option>Futurismo</option><option>Naturaleza</option></select></div>
+          <div class="field"><label for="buscar">Buscar destino</label><input id="buscar" type="search" placeholder="Buscar por obra o lugar..."></div>
+        </fieldset>
+        <p id="filter-note" class="filter-note">Vista previa: los filtros aún no están disponibles. A continuación se muestran todos los destinos.</p>
+      </div>
+    </section>
+
+    <section class="section section-soft" aria-labelledby="lista-title">
+      <div class="container"><h2 id="lista-title" class="sr-only">Listado de destinos</h2>
+        <div class="cards destination-grid" id="destinos-grid">
+          <article class="card" id="akihabara"><img loading="lazy" src="images/akihabara.jpg" alt="Calles comerciales de Akihabara con anuncios luminosos" width="1344" height="768"><div class="card-body"><span class="badge">Cultura Otaku</span><p class="meta">◉ Akihabara — Tokio</p><h3>Barrio Eléctrico</h3><p>El epicentro global de la cultura otaku, con tiendas de coleccionismo, tecnología y manga.</p></div><a class="card-link" href="planifica.html#dia1"><span>Ver más / <span lang="en">Read More</span></span><span aria-hidden="true">→</span></a></article>
+          <article class="card" id="kanda"><img loading="lazy" src="images/kanda-myojin.jpg" alt="Edificio principal del santuario Kanda Myojin" width="1344" height="768"><div class="card-body"><span class="badge">Tradición</span><p class="meta">◉ Kanda Myojin — Tokio</p><h3>Santuario Histórico</h3><p>Un puente entre la tradición ancestral de Edo y el anime moderno.</p></div><a class="card-link" href="planifica.html#dia1"><span>Ver más / <span lang="en">Read More</span></span><span aria-hidden="true">→</span></a></article>
+          <article class="card" id="odaiba"><img loading="lazy" src="images/odaiba.jpg" alt="Bahía de Odaiba con gran estatua de robot al atardecer" width="1344" height="768"><div class="card-body"><span class="badge">Futurismo</span><p class="meta">◉ Odaiba — Tokio</p><h3>Bahía Futurista</h3><p>La costa artificial donde la ciencia ficción cobra vida junto al Rainbow Bridge.</p></div><a class="card-link" href="planifica.html#dia1"><span>Ver más / <span lang="en">Read More</span></span><span aria-hidden="true">→</span></a></article>
+          <article class="card" id="kamakura"><img loading="lazy" src="images/kamakura.jpg" alt="Santuario tradicional rodeado de vegetación en Kamakura" width="1344" height="768"><div class="card-body"><span class="badge">Tradición · Naturaleza</span><p class="meta">◉ Kamakura — Kanagawa</p><h3>Santuarios y Templos Antiguos</h3><p>Antigua capital costera rodeada de colinas verdes, templos zen y el Gran Buda de bronce.</p></div><a class="card-link" href="planifica.html#dia3"><span>Ver más / <span lang="en">Read More</span></span><span aria-hidden="true">→</span></a></article>
+          <article class="card" id="enoshima"><img loading="lazy" src="images/enoshima.jpg" alt="Vista aérea del puente y la costa de Enoshima al atardecer" width="1344" height="768"><div class="card-body"><span class="badge">Costa · Naturaleza</span><p class="meta">◉ Enoshima — Kanagawa</p><h3>Isla de la Costa Azul</h3><p>Isla conectada por un puente sobre el mar de Shonan, famosa por sus santuarios y vistas al atardecer.</p></div><a class="card-link" href="planifica.html#dia3"><span>Ver más / <span lang="en">Read More</span></span><span aria-hidden="true">→</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title"><div class="container"><p class="eyebrow eyebrow-light">Tu próxima aventura</p><h2 id="cta-title">¿No sabes por dónde empezar tu viaje de peregrinaje?</h2><p>Permítenos ayudarte a diseñar una ruta que conecte tus historias favoritas con templos, paisajes y rincones icónicos de Japón.</p><a class="btn btn-primary" href="planifica.html">Planifica tu viaje</a></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-grid"><div><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">AJ</span><span>ANIME JAPAN <span class="brand-accent">TRAVEL</span></span></a><p>Portal bilingüe para explorar la convergencia entre el turismo tradicional de Japón y la animación.</p></div><div><h2>Contenido</h2><ul><li><a href="index.html">Inicio</a></li><li><a href="destinos.html">Destinos</a></li><li><a href="planifica.html">Planifica tu viaje</a></li><li><a href="planifica.html#mapa">Mapa interactivo</a></li></ul></div><div><h2>Comunidad</h2><ul class="footer-plain"><li>Prensa</li><li>Proyectos HCI</li><li>Soporte</li><li>Contacto</li></ul></div><div><h2>Idioma / Lang</h2><ul><li><a href="destinos.html" data-lang="es">ES (Español)</a></li><li><a href="#intro-en" data-lang="en">EN (resumen en inglés)</a></li></ul></div></div><div class="footer-bottom"><span>© 2026 Anime Japan Travel. Fines académicos.</span><span>♥ Hecho con amor por Japón</span></div></div></footer>
+</body>
+</html>
