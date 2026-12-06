@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Anime Japan Travel: turismo bilingüe de Japón inspirado en la cultura del anime.">
-  <title>Inicio | Anime Japan Travel</title>
+  <meta name="description" data-i18n-attr="content:home.description" content="Anime Japan Travel: turismo bilingüe de Japón inspirado en la cultura del anime.">
+  <title data-i18n="home.title">Inicio | Anime Japan Travel</title>
   <link rel="preload" href="images/hero-akihabara.jpg" as="image">
   <link rel="icon" href="images/favicon.png" type="image/png" sizes="32x32">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
@@ -19,12 +19,12 @@
         <span class="brand-mark" aria-hidden="true">AJ</span>
         <span class="brand-text">ANIME JAPAN <span class="brand-accent">TRAVEL</span><small>BILINGUAL TOURISM PLATFORM · 観光</small></span>
       </a>
-      <nav class="main-nav" aria-label="Navegación principal">
+      <nav class="main-nav" aria-label="Navegación principal" data-i18n-attr="aria-label:nav.label">
         <ul>
           <li><a href="index.html" aria-current="page" data-i18n="nav.home">Inicio</a></li>
           <li class="has-submenu">
             <a href="destinos.html" data-i18n="nav.destinations">Destinos</a>
-            <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-destinos" aria-label="Submenú de Destinos" data-i18n-label="nav.toggleDestinations"><span aria-hidden="true">▾</span></button>
+            <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-destinos" aria-label="Submenú de Destinos" data-i18n-attr="aria-label:nav.toggleDestinations"><span aria-hidden="true">▾</span></button>
             <ul class="submenu" id="submenu-destinos">
               <li><a href="destinos.html#akihabara">Akihabara</a></li>
               <li><a href="destinos.html#kanda">Kanda Myojin</a></li>
@@ -35,7 +35,7 @@
           </li>
           <li class="has-submenu">
             <a href="planifica.html" data-i18n="nav.plan">Planifica tu viaje</a>
-            <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-planifica" aria-label="Submenú de Planifica tu viaje" data-i18n-label="nav.togglePlan"><span aria-hidden="true">▾</span></button>
+            <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-planifica" aria-label="Submenú de Planifica tu viaje" data-i18n-attr="aria-label:nav.togglePlan"><span aria-hidden="true">▾</span></button>
             <ul class="submenu" id="submenu-planifica">
               <li><a href="planifica.html#dia1" data-i18n="nav.day1">Día 1 · Inmersión en Tokio</a></li>
               <li><a href="planifica.html#dia2" data-i18n="nav.day2">Día 2 · Contrastes urbanos</a></li>
@@ -45,8 +45,8 @@
           </li>
         </ul>
       </nav>
-      <nav class="lang-nav" aria-label="Idioma">
-        <ul><li><a href="index.html" aria-current="true" data-lang="es">ES</a></li><li><a href="#english-note" data-lang="en"><span lang="en">EN</span><span class="sr-only"> (resumen en inglés)</span></a></li></ul>
+      <nav class="lang-nav" aria-label="Idioma" data-i18n-attr="aria-label:lang.label">
+        <ul><li><a href="index.html" aria-current="true" data-lang="es" lang="es">ES<span class="sr-only"> (Español)</span></a></li><li><a href="index.html" data-lang="en" lang="en">EN<span class="sr-only"> (English)</span></a></li></ul>
       </nav>
     </div>
   </header>
@@ -67,13 +67,13 @@
   <main id="contenido" tabindex="-1">
     <section class="hero hero-home" aria-labelledby="hero-title">
       <div class="container">
-        <p class="eyebrow eyebrow-light">◉ Bilingual Explorer Experience</p>
-        <h1 id="hero-title">Descubre Japón a través del mundo del anime</h1>
-        <p>Explora lugares reales, conoce sus historias y crea tu propia ruta por Japón.</p>
-        <p class="english-line" lang="en" id="english-note">Connect with the roots of your favorite narratives.</p>
+        <p class="eyebrow eyebrow-light" data-i18n="home.hero.eyebrow">◉ Experiencia de exploración bilingüe</p>
+        <h1 id="hero-title" data-i18n="home.hero.title">Descubre Japón a través del mundo del anime</h1>
+        <p data-i18n="home.hero.text">Explora lugares reales, conoce sus historias y crea tu propia ruta por Japón.</p>
+        <p class="english-line" id="english-note" data-i18n="home.hero.tagline">Conecta con las raíces de tus historias favoritas.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="destinos.html">Explorar destinos</a>
-          <a class="btn btn-ghost" href="planifica.html#mapa">Ver mapa interactivo</a>
+          <a class="btn btn-primary" href="destinos.html" data-i18n="btn.exploreDestinations">Explorar destinos</a>
+          <a class="btn btn-ghost" href="planifica.html#mapa" data-i18n="home.hero.map">Ver mapa interactivo</a>
         </div>
       </div>
     </section>
@@ -82,38 +82,38 @@
     <section class="section" aria-labelledby="slider-title">
       <div class="container">
         <div class="section-head">
-          <div><p class="eyebrow">Galería / <span lang="en">Route Postcards</span></p><h2 class="section-title" id="slider-title">Postales de la ruta</h2></div>
-          <p>Un recorrido visual por las paradas del itinerario de tres días. Avanza con los botones, los puntos o las flechas del teclado.</p>
+          <div><p class="eyebrow" data-i18n="home.slider.eyebrow">Galería</p><h2 class="section-title" id="slider-title" data-i18n="home.slider.title">Postales de la ruta</h2></div>
+          <p data-i18n="home.slider.intro">Un recorrido visual por las paradas del itinerario de tres días. Avanza con los botones, los puntos o las flechas del teclado.</p>
         </div>
         <div class="slider" data-slider data-interval="5000" role="group" aria-roledescription="carrusel" aria-label="Postales de la ruta">
           <div class="slider-viewport" id="slider-slides" aria-live="off">
             <figure class="slide is-active" role="group" aria-roledescription="diapositiva" aria-label="1 de 7">
-              <img src="images/it-akihabara.jpg" alt="Cruce urbano iluminado de Akihabara por la noche" width="1184" height="864">
-              <figcaption class="slide-caption"><p class="slide-meta">Día 1 · Tokio</p><h3>Akihabara, Barrio Eléctrico</h3><a href="planifica.html#dia1">Ver en el itinerario <span aria-hidden="true">→</span></a></figcaption>
+              <img src="images/it-akihabara.jpg" alt="Cruce urbano iluminado de Akihabara por la noche" data-i18n-attr="alt:img.itAkihabara" width="1184" height="864">
+              <figcaption class="slide-caption"><p class="slide-meta" data-i18n="slide.day1">Día 1 · Tokio</p><h3 data-i18n="slide.akihabara">Akihabara, Barrio Eléctrico</h3><a href="planifica.html#dia1"><span data-i18n="slide.link">Ver en el itinerario</span> <span aria-hidden="true">→</span></a></figcaption>
             </figure>
             <figure class="slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 7">
-              <img loading="lazy" src="images/it-kanda.jpg" alt="Santuario Kanda Myojin visto desde su entrada" width="1184" height="864">
-              <figcaption class="slide-caption"><p class="slide-meta">Día 1 · Tokio</p><h3>Santuario Kanda Myojin</h3><a href="planifica.html#dia1">Ver en el itinerario <span aria-hidden="true">→</span></a></figcaption>
+              <img loading="lazy" src="images/it-kanda.jpg" alt="Santuario Kanda Myojin visto desde su entrada" data-i18n-attr="alt:img.itKanda" width="1184" height="864">
+              <figcaption class="slide-caption"><p class="slide-meta" data-i18n="slide.day1">Día 1 · Tokio</p><h3 data-i18n="slide.kanda">Santuario Kanda Myojin</h3><a href="planifica.html#dia1"><span data-i18n="slide.link">Ver en el itinerario</span> <span aria-hidden="true">→</span></a></figcaption>
             </figure>
             <figure class="slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 7">
-              <img loading="lazy" src="images/it-odaiba.jpg" alt="Estatua de robot gigante en la zona de Odaiba" width="1184" height="864">
-              <figcaption class="slide-caption"><p class="slide-meta">Día 1 · Tokio</p><h3>Odaiba, Bahía Futurista</h3><a href="planifica.html#dia1">Ver en el itinerario <span aria-hidden="true">→</span></a></figcaption>
+              <img loading="lazy" src="images/it-odaiba.jpg" alt="Estatua de robot gigante en la zona de Odaiba" data-i18n-attr="alt:img.itOdaiba" width="1184" height="864">
+              <figcaption class="slide-caption"><p class="slide-meta" data-i18n="slide.day1">Día 1 · Tokio</p><h3 data-i18n="slide.odaiba">Odaiba, Bahía Futurista</h3><a href="planifica.html#dia1"><span data-i18n="slide.link">Ver en el itinerario</span> <span aria-hidden="true">→</span></a></figcaption>
             </figure>
             <figure class="slide" role="group" aria-roledescription="diapositiva" aria-label="4 de 7">
-              <img loading="lazy" src="images/it-shibuya.jpg" alt="Cruce peatonal de Shibuya lleno de personas" width="1184" height="864">
-              <figcaption class="slide-caption"><p class="slide-meta">Día 2 · Tokio</p><h3>Cruce de Shibuya</h3><a href="planifica.html#dia2">Ver en el itinerario <span aria-hidden="true">→</span></a></figcaption>
+              <img loading="lazy" src="images/it-shibuya.jpg" alt="Cruce peatonal de Shibuya lleno de personas" data-i18n-attr="alt:img.itShibuya" width="1184" height="864">
+              <figcaption class="slide-caption"><p class="slide-meta" data-i18n="slide.day2">Día 2 · Tokio</p><h3 data-i18n="place.shibuya">Cruce de Shibuya</h3><a href="planifica.html#dia2"><span data-i18n="slide.link">Ver en el itinerario</span> <span aria-hidden="true">→</span></a></figcaption>
             </figure>
             <figure class="slide" role="group" aria-roledescription="diapositiva" aria-label="5 de 7">
-              <img loading="lazy" src="images/it-ikebukuro.jpg" alt="Calle comercial de Ikebukuro con anuncios y tiendas" width="1184" height="864">
-              <figcaption class="slide-caption"><p class="slide-meta">Día 2 · Tokio</p><h3>Ikebukuro y Otome Road</h3><a href="planifica.html#dia2">Ver en el itinerario <span aria-hidden="true">→</span></a></figcaption>
+              <img loading="lazy" src="images/it-ikebukuro.jpg" alt="Calle comercial de Ikebukuro con anuncios y tiendas" data-i18n-attr="alt:img.itIkebukuro" width="1184" height="864">
+              <figcaption class="slide-caption"><p class="slide-meta" data-i18n="slide.day2">Día 2 · Tokio</p><h3 data-i18n="slide.ikebukuro">Ikebukuro y Otome Road</h3><a href="planifica.html#dia2"><span data-i18n="slide.link">Ver en el itinerario</span> <span aria-hidden="true">→</span></a></figcaption>
             </figure>
             <figure class="slide" role="group" aria-roledescription="diapositiva" aria-label="6 de 7">
-              <img loading="lazy" src="images/it-kamakura.jpg" alt="Tren costero Enoden junto al mar en Kamakura" width="1184" height="864">
-              <figcaption class="slide-caption"><p class="slide-meta">Día 3 · Kanagawa</p><h3>Kamakura y el tren Enoden</h3><a href="planifica.html#dia3">Ver en el itinerario <span aria-hidden="true">→</span></a></figcaption>
+              <img loading="lazy" src="images/it-kamakura.jpg" alt="Tren costero Enoden junto al mar en Kamakura" data-i18n-attr="alt:img.itKamakura" width="1184" height="864">
+              <figcaption class="slide-caption"><p class="slide-meta" data-i18n="slide.day3">Día 3 · Kanagawa</p><h3 data-i18n="slide.kamakura">Kamakura y el tren Enoden</h3><a href="planifica.html#dia3"><span data-i18n="slide.link">Ver en el itinerario</span> <span aria-hidden="true">→</span></a></figcaption>
             </figure>
             <figure class="slide" role="group" aria-roledescription="diapositiva" aria-label="7 de 7">
-              <img loading="lazy" src="images/it-enoshima.jpg" alt="Isla de Enoshima iluminada por el atardecer" width="1184" height="864">
-              <figcaption class="slide-caption"><p class="slide-meta">Día 3 · Kanagawa</p><h3>Isla de Enoshima</h3><a href="planifica.html#dia3">Ver en el itinerario <span aria-hidden="true">→</span></a></figcaption>
+              <img loading="lazy" src="images/it-enoshima.jpg" alt="Isla de Enoshima iluminada por el atardecer" data-i18n-attr="alt:img.itEnoshima" width="1184" height="864">
+              <figcaption class="slide-caption"><p class="slide-meta" data-i18n="slide.day3">Día 3 · Kanagawa</p><h3 data-i18n="slide.enoshima">Isla de Enoshima</h3><a href="planifica.html#dia3"><span data-i18n="slide.link">Ver en el itinerario</span> <span aria-hidden="true">→</span></a></figcaption>
             </figure>
           </div>
           <div class="slider-controls">
@@ -130,24 +130,24 @@
     <section class="section section-soft" aria-labelledby="destacados-title">
       <div class="container">
         <div class="section-head">
-          <div><p class="eyebrow">Exploración / Destinations</p><h2 class="section-title" id="destacados-title">Destinos Destacados</h2></div>
-          <p>Lugares emblemáticos de la geografía japonesa inmortalizados por la animación contemporánea.</p>
+          <div><p class="eyebrow" data-i18n="home.featured.eyebrow">Exploración</p><h2 class="section-title" id="destacados-title" data-i18n="home.featured.title">Destinos Destacados</h2></div>
+          <p data-i18n="home.featured.intro">Lugares emblemáticos de la geografía japonesa inmortalizados por la animación contemporánea.</p>
         </div>
         <div class="cards">
           <article class="card">
-            <img loading="lazy" src="images/akihabara.jpg" srcset="images/akihabara-800.jpg 800w, images/akihabara.jpg 1344w" sizes="(max-width: 620px) calc(100vw - 1.3rem), (max-width: 900px) calc(50vw - 1.65rem), (max-width: 1212px) calc(33vw - 1.5rem), 380px" alt="Calles iluminadas y comercios de Akihabara en Tokio" width="1344" height="768">
-            <div class="card-body"><span class="badge">Cultura Otaku</span><p class="meta">◉ Akihabara — Tokio</p><h3>Barrio Eléctrico</h3><p>El epicentro global de la cultura otaku. Calles bañadas en neón que albergan tiendas de coleccionismo, tecnología y manga.</p></div>
-            <a class="card-link" href="destinos.html#akihabara"><span>Ver más / <span lang="en">Read More</span></span><span aria-hidden="true">→</span></a>
+            <img loading="lazy" src="images/akihabara.jpg" srcset="images/akihabara-800.jpg 800w, images/akihabara.jpg 1344w" sizes="(max-width: 620px) calc(100vw - 1.3rem), (max-width: 900px) calc(50vw - 1.65rem), (max-width: 1212px) calc(33vw - 1.5rem), 380px" alt="Calles iluminadas y comercios de Akihabara en Tokio" data-i18n-attr="alt:home.img.akihabara" width="1344" height="768">
+            <div class="card-body"><span class="badge" data-i18n="badge.otaku">Cultura Otaku</span><p class="meta" data-i18n="meta.akihabara">◉ Akihabara — Tokio</p><h3 data-i18n="title.akihabara">Barrio Eléctrico</h3><p data-i18n="home.card.akihabara">El epicentro global de la cultura otaku. Calles bañadas en neón que albergan tiendas de coleccionismo, tecnología y manga.</p></div>
+            <a class="card-link" href="destinos.html#akihabara"><span data-i18n="card.more">Ver más</span><span aria-hidden="true">→</span></a>
           </article>
           <article class="card">
-            <img loading="lazy" src="images/kanda-myojin.jpg" srcset="images/kanda-myojin-800.jpg 800w, images/kanda-myojin.jpg 1344w" sizes="(max-width: 620px) calc(100vw - 1.3rem), (max-width: 900px) calc(50vw - 1.65rem), (max-width: 1212px) calc(33vw - 1.5rem), 380px" alt="Santuario Kanda Myojin iluminado por la noche" width="1344" height="768">
-            <div class="card-body"><span class="badge">Tradición</span><p class="meta">◉ Kanda Myojin — Tokio</p><h3>Santuario Histórico</h3><p>Un puente entre la tradición ancestral de Edo y el anime moderno, conocido por colaboraciones oficiales y plegarias de creadores.</p></div>
-            <a class="card-link" href="destinos.html#kanda"><span>Ver más / <span lang="en">Read More</span></span><span aria-hidden="true">→</span></a>
+            <img loading="lazy" src="images/kanda-myojin.jpg" srcset="images/kanda-myojin-800.jpg 800w, images/kanda-myojin.jpg 1344w" sizes="(max-width: 620px) calc(100vw - 1.3rem), (max-width: 900px) calc(50vw - 1.65rem), (max-width: 1212px) calc(33vw - 1.5rem), 380px" alt="Santuario Kanda Myojin iluminado por la noche" data-i18n-attr="alt:home.img.kanda" width="1344" height="768">
+            <div class="card-body"><span class="badge" data-i18n="badge.tradition">Tradición</span><p class="meta" data-i18n="meta.kanda">◉ Kanda Myojin — Tokio</p><h3 data-i18n="title.kanda">Santuario Histórico</h3><p data-i18n="home.card.kanda">Un puente entre la tradición ancestral de Edo y el anime moderno, conocido por colaboraciones oficiales y plegarias de creadores.</p></div>
+            <a class="card-link" href="destinos.html#kanda"><span data-i18n="card.more">Ver más</span><span aria-hidden="true">→</span></a>
           </article>
           <article class="card">
-            <img loading="lazy" src="images/odaiba.jpg" srcset="images/odaiba-800.jpg 800w, images/odaiba.jpg 1344w" sizes="(max-width: 620px) calc(100vw - 1.3rem), (max-width: 900px) calc(50vw - 1.65rem), (max-width: 1212px) calc(33vw - 1.5rem), 380px" alt="Robot gigante junto a la bahía de Odaiba al atardecer" width="1344" height="768">
-            <div class="card-body"><span class="badge">Futurismo</span><p class="meta">◉ Odaiba — Tokio</p><h3>Bahía Futurista</h3><p>La costa artificial donde la ciencia ficción cobra vida frente al Rainbow Bridge y a grandes íconos tecnológicos.</p></div>
-            <a class="card-link" href="destinos.html#odaiba"><span>Ver más / <span lang="en">Read More</span></span><span aria-hidden="true">→</span></a>
+            <img loading="lazy" src="images/odaiba.jpg" srcset="images/odaiba-800.jpg 800w, images/odaiba.jpg 1344w" sizes="(max-width: 620px) calc(100vw - 1.3rem), (max-width: 900px) calc(50vw - 1.65rem), (max-width: 1212px) calc(33vw - 1.5rem), 380px" alt="Robot gigante junto a la bahía de Odaiba al atardecer" data-i18n-attr="alt:home.img.odaiba" width="1344" height="768">
+            <div class="card-body"><span class="badge" data-i18n="badge.futurism">Futurismo</span><p class="meta" data-i18n="meta.odaiba">◉ Odaiba — Tokio</p><h3 data-i18n="title.odaiba">Bahía Futurista</h3><p data-i18n="home.card.odaiba">La costa artificial donde la ciencia ficción cobra vida frente al Rainbow Bridge y a grandes íconos tecnológicos.</p></div>
+            <a class="card-link" href="destinos.html#odaiba"><span data-i18n="card.more">Ver más</span><span aria-hidden="true">→</span></a>
           </article>
         </div>
       </div>
@@ -156,20 +156,20 @@
     <section class="section" aria-labelledby="cronica-title">
       <div class="container story-grid">
         <div>
-          <p class="eyebrow">Crónica / Cultural Insight</p>
-          <h2 class="section-title" id="cronica-title">Japón más allá de la pantalla</h2>
-          <p><strong>El turismo de anime (Seichijunrei) es el arte de peregrinar a los escenarios reales que inspiraron tus obras favoritas.</strong></p>
-          <p class="lead">Nuestra misión es conectar a los viajeros internacionales con la esencia auténtica de Japón. Al cruzar el umbral entre la animación y la realidad, no solo visitas locaciones fotográficas: te adentras en distritos, templos y comunidades con historia.</p>
-          <p class="lead" lang="en">Anime tourism serves as a bridge to Japanese geography, traditions, historic preservation and culinary legacy.</p>
-          <div class="stats" role="group" aria-label="Características de la plataforma">
-            <div class="stat"><strong>150+</strong><span>Rutas Reales</span></div>
-            <div class="stat"><strong>ES/EN</strong><span>Resúmenes en inglés</span></div>
-            <div class="stat"><strong>24/7</strong><span>Guía de Viaje</span></div>
+          <p class="eyebrow" data-i18n="home.story.eyebrow">Crónica cultural</p>
+          <h2 class="section-title" id="cronica-title" data-i18n="home.story.title">Japón más allá de la pantalla</h2>
+          <p><strong data-i18n="home.story.highlight">El turismo de anime (Seichijunrei) es el arte de peregrinar a los escenarios reales que inspiraron tus obras favoritas.</strong></p>
+          <p class="lead" data-i18n="home.story.mission">Nuestra misión es conectar a los viajeros internacionales con la esencia auténtica de Japón. Al cruzar el umbral entre la animación y la realidad, no solo visitas locaciones fotográficas: te adentras en distritos, templos y comunidades con historia.</p>
+          <p class="lead" data-i18n="home.story.bridge">El turismo de anime es un puente hacia la geografía, las tradiciones, la preservación histórica y el legado culinario de Japón.</p>
+          <div class="stats" role="group" aria-label="Características de la plataforma" data-i18n-attr="aria-label:home.stats.label">
+            <div class="stat"><strong>150+</strong><span data-i18n="home.stats.routes">Rutas Reales</span></div>
+            <div class="stat"><strong>ES/EN</strong><span data-i18n="home.stats.bilingual">Contenido bilingüe</span></div>
+            <div class="stat"><strong>24/7</strong><span data-i18n="home.stats.guide">Guía de Viaje</span></div>
           </div>
         </div>
         <figure>
-          <img loading="lazy" src="images/seichijunrei.jpg" alt="Calle tradicional japonesa enmarcada por flores de cerezo" width="1152" height="896">
-          <figcaption class="sr-only">Ejemplo visual de un destino de peregrinaje Seichijunrei.</figcaption>
+          <img loading="lazy" src="images/seichijunrei.jpg" alt="Calle tradicional japonesa enmarcada por flores de cerezo" data-i18n-attr="alt:home.img.story" width="1152" height="896">
+          <figcaption class="sr-only" data-i18n="home.story.caption">Ejemplo visual de un destino de peregrinaje Seichijunrei.</figcaption>
         </figure>
       </div>
     </section>
@@ -178,12 +178,12 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">AJ</span><span>ANIME JAPAN <span class="brand-accent">TRAVEL</span></span></a><p>Tu portal bilingüe para explorar la convergencia entre el turismo tradicional de Japón y la animación.</p></div>
-        <div><h2>Contenido</h2><ul><li><a href="index.html">Inicio</a></li><li><a href="destinos.html">Destinos</a></li><li><a href="planifica.html">Planifica tu viaje</a></li><li><a href="planifica.html#mapa">Mapa interactivo</a></li></ul></div>
-        <div><h2>Comunidad</h2><ul class="footer-plain"><li>Prensa</li><li>Proyectos HCI</li><li>Soporte</li><li>Contacto</li></ul></div>
-        <div><h2>Idioma / Lang</h2><ul><li><a href="index.html" data-lang="es">ES (Español)</a></li><li><a href="#english-note" data-lang="en">EN (resumen en inglés)</a></li></ul></div>
+        <div><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">AJ</span><span>ANIME JAPAN <span class="brand-accent">TRAVEL</span></span></a><p data-i18n="footer.about">Tu portal bilingüe para explorar la convergencia entre el turismo tradicional de Japón y la animación.</p></div>
+        <div><h2 data-i18n="footer.content">Contenido</h2><ul><li><a href="index.html" data-i18n="nav.home">Inicio</a></li><li><a href="destinos.html" data-i18n="nav.destinations">Destinos</a></li><li><a href="planifica.html" data-i18n="nav.plan">Planifica tu viaje</a></li><li><a href="planifica.html#mapa" data-i18n="footer.map">Mapa interactivo</a></li></ul></div>
+        <div><h2 data-i18n="footer.community">Comunidad</h2><ul class="footer-plain"><li data-i18n="footer.press">Prensa</li><li data-i18n="footer.hci">Proyectos HCI</li><li data-i18n="footer.support">Soporte</li><li data-i18n="footer.contact">Contacto</li></ul></div>
+        <div><h2 data-i18n="lang.label">Idioma</h2><ul><li><a href="index.html" data-lang="es" lang="es">ES (Español)</a></li><li><a href="index.html" data-lang="en" lang="en">EN (English)</a></li></ul></div>
       </div>
-      <div class="footer-bottom"><span>© 2026 Anime Japan Travel. Fines académicos.</span><span>♥ Hecho con amor por Japón</span></div>
+      <div class="footer-bottom"><span data-i18n="footer.rights">© 2026 Anime Japan Travel. Fines académicos.</span><span data-i18n="footer.love">♥ Hecho con amor por Japón</span></div>
     </div>
   </footer>
 </body>
